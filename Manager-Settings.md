@@ -1,4 +1,4 @@
-#Manager Settings
+
 The Manager Settings control the basic settings of the manager application.
 ![](https://github.com/SirBitesalot/AvorionServerManager/blob/master/AvorionServerManager/Images/avorionFolder.JPG)
 
