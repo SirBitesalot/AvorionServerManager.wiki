@@ -1,4 +1,4 @@
-#Server Installation
+
 
 To install an Avorion Server steamcmd is required you can download it and get information about it from this site:
  [SteamCMD link](https://developer.valvesoftware.com/wiki/SteamCMD)
