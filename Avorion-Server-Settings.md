@@ -1,4 +1,4 @@
-#Avorion Server Settings
+
 
 These settings are used for the game Server.
 
